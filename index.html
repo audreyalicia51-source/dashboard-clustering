@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Clustering Nominal Pembayaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Dashboard Clustering Nominal Pembayaran</h1>
+        <p>
+            Implementasi Algoritma K-Means pada Sistem Odoo Versi 11
+        </p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#analisis">Analisis</a>
+        <a href="#dokumentasi">Dokumentasi</a>
+    </nav>
+
+    <!-- SECTION: TENTANG -->
+    <section id="tentang">
+        <h2>Tentang Penelitian</h2>
+        <p>
+            Website ini dibuat sebagai media pendukung untuk menampilkan hasil
+            visualisasi data dari penelitian tugas akhir berjudul
+            <strong>“Implementasi Algoritma K-Means untuk Clustering Nominal Pembayaran
+                pada Sistem Odoo Versi 11 di PT. XYZ”</strong>.
+        </p>
+        <p>
+            Dashboard visualisasi dikembangkan menggunakan <strong>Tableau</strong>
+            dan diintegrasikan ke dalam website agar hasil analisis data dapat
+            dipahami secara interaktif dan komprehensif.
+        </p>
+    </section>
+
+    <!-- SECTION: DASHBOARD -->
+    <section id="dashboard">
+        <h2>Dashboard Visualisasi Data</h2>
+        <p>
+            Dashboard berikut menampilkan hasil clustering nominal pembayaran pelanggan
+            menggunakan algoritma K-Means yang dibagi ke dalam tiga cluster:
+            <em>rendah, sedang, dan tinggi</em>.
+        </p>
+
+        <!-- EMBED TABLEAU -->
+        <div class="tableau-container">
+            <div class='tableauPlaceholder' id='viz1767860738423'>
+                <noscript>
+                    <a href='#'>
+                        <img alt='Dashboard 1' src='https://public.tableau.com/static/images/WY/WY5RDKZH2/1.png'
+                            style='border: none' />
+                    </a>
+                </noscript>
+                <object class='tableauViz'>
+                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='path' value='shared/WY5RDKZH2' />
+                    <param name='toolbar' value='yes' />
+                    <param name='language' value='en-US' />
+                </object>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: ANALISIS -->
+    <section id="analisis">
+        <h2>Analisis Hasil Clustering</h2>
+        <ul>
+            <li>
+                <strong>Cluster Rendah</strong> menunjukkan mayoritas pelanggan
+                dengan nominal pembayaran kecil namun jumlah transaksi tinggi.
+            </li>
+            <li>
+                <strong>Cluster Sedang</strong> merepresentasikan pelanggan dengan
+                nilai pembayaran menengah dan frekuensi transaksi stabil.
+            </li>
+            <li>
+                <strong>Cluster Tinggi</strong> berisi pelanggan dengan nominal
+                pembayaran besar namun jumlahnya relatif sedikit.
+            </li>
+        </ul>
+        <p>
+            Hasil clustering ini dapat digunakan oleh manajemen sebagai dasar
+            pengambilan keputusan terkait strategi penagihan dan pengelolaan arus kas.
+        </p>
+    </section>
+
+    <!-- SECTION: DOKUMENTASI -->
+    <section id="dokumentasi">
+        <h2>Dokumentasi & Proses</h2>
+        <p>
+            Proses penelitian dimulai dari pengolahan data pembayaran pada sistem Odoo,
+            dilanjutkan dengan proses preprocessing data, penerapan algoritma K-Means,
+            dan visualisasi hasil menggunakan Tableau.
+        </p>
+
+        <!-- OPSIONAL GAMBAR -->
+        <img src="assets/img/dokumentasi.png" alt="Dokumentasi Penelitian" class="doc-img">
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 | Audrey Alicia <br>
+            Sistem Informasi – Universitas Pembangunan Jaya
+        </p>
+    </footer>
+
+    <!-- SCRIPT TABLEAU -->
+    <script type="text/javascript">
+        var divElement = document.getElementById('viz1767860738423');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = '850px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+
+</body>
+
+</html>
